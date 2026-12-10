@@ -3,6 +3,9 @@
 
 One line, 133 characters: the 'your session has expired' notice, rewritten
 as funny and as painful as possible.
+
+The line is written verbatim; keep it a single line so the entry stays
+inside the competition's one-line gate.
 """
 
 import os
